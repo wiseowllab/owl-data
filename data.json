@@ -32,6 +32,11 @@
   "substack": {
     "latest": [
       {
+        "title": "本を閉じたあとが、本番です。読み終えた人への5つの先回り",
+        "url": "https://wiseowllab.substack.com/p/5-aa1",
+        "date": "2026-11-30"
+      },
+      {
         "title": "発売直後。Kindle本制作現場の裏側を、3つお見せします！",
         "url": "https://wiseowllab.substack.com/p/kindle3",
         "date": "2026-11-29"
@@ -49,11 +54,6 @@
       {
         "title": "一人で作れることと、一人でしか作らないことは、別",
         "url": "https://wiseowllab.substack.com/p/50e",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "「この本は、誰のための本か」を書いておく",
-        "url": "https://wiseowllab.substack.com/p/fe7",
         "date": "2026-11-16"
       }
     ],
@@ -75,5 +75,5 @@
       }
     ]
   },
-  "updated": "2026-11-29T20:00+09:00"
+  "updated": "2026-11-30T10:42+09:00"
 }
